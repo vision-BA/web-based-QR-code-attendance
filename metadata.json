@@ -1,0 +1,6 @@
+{
+  "name": "Quorum Attendance",
+  "description": "University student attendance management and reporting system powered by dynamic QR codes, role-based dashboards, and PostgreSQL analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
